@@ -1,0 +1,36 @@
+# Web framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Config / validation
+pydantic
+pydantic-settings
+python-dotenv
+
+# Database (async PostgreSQL)
+sqlalchemy>=2.0
+asyncpg
+alembic
+psycopg2-binary
+
+# AI / LLM
+langchain
+langchain-core
+langchain-openai
+langgraph
+openai
+
+# OCR & document parsing
+pdfplumber>=0.11.0
+pytesseract>=0.3.10
+pdf2image>=1.17.0
+Pillow>=10.0.0
+
+# Utilities
+httpx
+tenacity
+
+# Tests
+pytest
+pytest-asyncio
